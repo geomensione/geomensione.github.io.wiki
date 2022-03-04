@@ -6,3 +6,5 @@ offscreencanvas https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas
 
 js canvas examples https://www.demo2s.com/javascript/javascript-canvas-example.html (on the same site a lot of examples for android, java,...)
 
+https://github.com/mrdoob/three.js/blob/master/examples/misc_controls_drag.html
+
